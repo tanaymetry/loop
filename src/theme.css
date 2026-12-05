@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* LOOP's cool, high-contrast "midnight glass" theme. */
+:root { color: #12213a; background: #eef4ff; }
+body { background: radial-gradient(circle at 86% 6%, #d8f3ff 0, transparent 30rem), linear-gradient(135deg, #f7fbff, #eaf1ff); }
+*, *::before, *::after { font-family: Inter, sans-serif !important; }
+.sidebar { background: rgba(246, 250, 255, .80); border-color: #d9e4f6; }
+.brand { font-weight: 800; letter-spacing: -1.4px; color: #112242; }
+.brand-loop { background: #1769e0; border-radius: 9px; }
+.side-kicker, .eyebrow { color: #72819a; font-weight: 700; letter-spacing: 1.1px; }
+.nav-link, .quiet-button { color: #5c6b82; }
+.nav-link.active { color: #123366; background: #fff; box-shadow: 0 6px 20px #1c4c8c14; }
+.sign-in-side, .primary-button { background: #145ac6; box-shadow: 0 9px 20px #145ac62a; }
+.primary-button:hover { background: #0f4fae; box-shadow: 0 13px 26px #145ac638; }
+.hero h1 em { color: #1769e0; }
+.hero-copy, .form-heading p:not(.eyebrow), .claims-intro { color: #5e6e85; }
+.discovery { border-color: #d4e0f1; }
+.search-box, .select-box, .item-card, .report-form, .auth-card, .claim-card { border-color: #d7e2f2; background: rgba(255,255,255,.78); }
+.search-box input, .select-box select { color: #263b5a; }
+.pill { border-color: #d1ddee; color: #5e6e85; }
+.pill.selected { border-color: #173e7a; background: #173e7a; }
+.image-area, .detail-photo { background: linear-gradient(135deg, #dcecff, #f2f8ff); color: #4d79b4; }
+.status-chip.lost { background: #c65255; }.status-chip.found { background: #187b72; }
+.card-body h3, .section-heading h2, .empty strong { color: #172b4d; }
+.card-body p, .empty { color: #71809a; }.card-body span { background: #e8f0fb; color: #3c5a85; }
+.report-form input, .report-form select, .report-form textarea, .auth-card input, .claim-box textarea { border-color: #d1ddee; background: #fff; color: #1b3153; }
+.report-form input:focus, .report-form textarea:focus, .report-form select:focus, .auth-card input:focus { border-color: #1769e0; box-shadow: 0 0 0 3px #1769e018; }
+.auth-page { background: radial-gradient(circle at 50% 8%, #d8f3ff, transparent 34rem), #edf4ff; }
+.text-button { color: #1769e0; }.back-link, .location { color: #536783; }
+.success-callout { background: #e7f7f4; color: #16675f; }.setup-notice { border-color: #a9d5ef; background: #edf9ff; color: #255a7f; }
