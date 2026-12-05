@@ -1,0 +1,8 @@
+/* The navigation is fixed, so reserve its exact desktop width for content instead
+   of relying on a grid track that can collapse or overflow in resized windows. */
+.app-shell { display: block; }
+.app-shell > main { min-width: 0; min-height: 100vh; margin-left: 248px; overflow-x: hidden; }
+
+@media (max-width: 760px) {
+  .app-shell > main { margin-left: 0; }
+}
