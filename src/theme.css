@@ -28,3 +28,7 @@ body { background: radial-gradient(circle at 86% 6%, #d8f3ff 0, transparent 30re
 .auth-page { background: radial-gradient(circle at 50% 8%, #d8f3ff, transparent 34rem), #edf4ff; }
 .text-button { color: #1769e0; }.back-link, .location { color: #536783; }
 .success-callout { background: #e7f7f4; color: #16675f; }.setup-notice { border-color: #a9d5ef; background: #edf9ff; color: #255a7f; }
+
+@media (max-width: 760px) {
+  .auth-page { min-height: calc(100dvh - 64px); }
+}
